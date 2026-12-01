@@ -2,7 +2,7 @@
 
 An intelligent invoice processing application built using Python, Streamlit, Retrieval-Augmented Generation (RAG), FAISS, Hugging Face embeddings and Groq LLM.
 
-## 🚀 Features
+##  Features
 
 - Upload and process PDF invoices.
 - Extract invoice text using PyMuPDF.
@@ -14,7 +14,7 @@ An intelligent invoice processing application built using Python, Streamlit, Ret
 - Display invoice details and financial breakdown.
 - Validate invoice calculations and identify inconsistencies.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - Python
 - Streamlit
@@ -24,7 +24,7 @@ An intelligent invoice processing application built using Python, Streamlit, Ret
 - Hugging Face Sentence Transformers
 - PyMuPDF
 
-## ⚙️ Installation
+##  Installation
 
 1. Clone the repository:
 
@@ -68,7 +68,7 @@ An intelligent invoice processing application built using Python, Streamlit, Ret
    streamlit run app.py
    ```
 
-## 🧠 How It Works
+##  How It Works
 
 1. Upload an invoice PDF.
 2. Extract text from the document.
@@ -79,7 +79,7 @@ An intelligent invoice processing application built using Python, Streamlit, Ret
 7. Extract structured invoice data.
 8. Validate invoice calculations and display results.
 
-## 🔐 Security
+##  Security
 
 Store API credentials in `.env`. Never commit API keys or sensitive credentials to GitHub.
 
