@@ -2,6 +2,9 @@
 
 An intelligent invoice processing application built using Python, Streamlit, Retrieval-Augmented Generation (RAG), FAISS, Hugging Face embeddings and Groq LLM.
 
+<img width="1536" height="1024" alt="AI-Powered Invoice Analyzer Showcase" src="https://github.com/user-attachments/assets/35bda011-5c77-4d7c-b1c5-701e0317f678" />
+
+
 ##  Features
 
 - Upload and process PDF invoices.
